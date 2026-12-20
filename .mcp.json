@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ineffable": {
+      "type": "http",
+      "url": "https://mcp.infb.app/mcp"
+    }
+  }
+}

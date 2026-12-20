@@ -1,0 +1,13 @@
+{
+  "name": "ineffable",
+  "displayName": "Ineffable",
+  "version": "1.0.0",
+  "description": "Search your Ineffable notes and tasks, and review your planner with Claude.",
+  "author": {
+    "name": "Ineffable",
+    "url": "https://infb.app"
+  },
+  "homepage": "https://infb.app",
+  "keywords": ["notes", "tasks", "planner", "productivity"],
+  "license": "LicenseRef-Ineffable-Proprietary"
+}
